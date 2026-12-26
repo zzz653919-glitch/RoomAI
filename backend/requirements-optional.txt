@@ -1,0 +1,2 @@
+# Speech input (MIT). Weights are a separate, explicit download (see README).
+faster-whisper>=1.0
