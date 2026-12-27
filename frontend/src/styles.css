@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@layer base { body { @apply bg-zinc-50 text-zinc-800 antialiased; } }
+@layer components {
+  .card { @apply rounded-2xl border border-zinc-200 bg-white shadow-sm; }
+  .btn { @apply rounded-xl border border-zinc-300 bg-white px-3 py-1.5 text-sm transition hover:bg-zinc-100 disabled:opacity-40; }
+  .btn-dark { @apply rounded-xl bg-zinc-900 px-4 py-1.5 text-sm text-white transition hover:bg-zinc-700 disabled:opacity-40; }
+  .chip { @apply rounded-full border border-zinc-300 bg-white px-3 py-1 text-xs disabled:opacity-40; }
+  .chip-on { @apply !border-zinc-900 !bg-zinc-900 text-white; }
+  .input { @apply w-full rounded-lg border border-zinc-300 bg-white px-2 py-1.5 text-sm text-zinc-800; }
+  .field { @apply flex flex-col gap-1 text-xs text-zinc-500 min-w-0; }
+  .h1 { @apply mb-4 text-3xl font-light tracking-tight; }
+  .h2 { @apply mb-5 text-2xl font-light; }
+  .h3 { @apply mb-2 font-medium; }
+  .hint { @apply text-xs text-zinc-500; }
+  .warn { @apply text-sm text-amber-700; }
+  .tag { @apply absolute top-3 rounded-full bg-black/60 px-3 py-1 text-xs text-white; }
+}

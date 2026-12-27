@@ -1,0 +1,11 @@
+starlette>=1.0
+uvicorn>=0.30
+pydantic>=2.9
+python-multipart>=0.0.9
+PyJWT>=2.9
+Pillow>=10
+reportlab>=4
+requests>=2.32
+# tests
+pytest>=8
+playwright>=1.45
